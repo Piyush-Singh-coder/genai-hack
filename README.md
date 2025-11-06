@@ -4,7 +4,7 @@ A full-stack application built for a Generative AI hackathon. This project featu
 
 ## 🚀 About This Project
 
-This repository contains the code for a project submitted to the "genai-hack" (Generative AI Hackathon). While the specific problem statement isn't detailed here, the application is structured to leverage Generative AI capabilities, likely involving a custom API or model integration on the backend with a user-facing interface on the frontend.
+The application is structured to leverage Generative AI capabilities, likely involving a custom API or model integration on the backend with a user-facing interface on the frontend.
 
 ---Develop an AI-powered API that ingests a video URL and verify the factual accuracy<img width="2782" height="166" alt="image" src="https://github.com/user-attachments/assets/bbda090d-63ca-4f25-bdee-8bcdc07fc467" />
 
@@ -63,6 +63,7 @@ To get a local copy up and running, follow these steps.
 * **Example Feature 1:** Video verify
 * **Example Feature 2:** Content verify
 
+* **Example Feature 2:** [PPT](https://drive.google.com/file/d/1sALO6nJToa_fa0uelDD74etjjY2HCACe/view?usp=drivesdk)
 --- [video url ](https://youtu.be/uxXSFvFLvM8)
 
 ## 📄 License
