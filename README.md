@@ -11,7 +11,7 @@ The application is structured to leverage Generative AI capabilities, likely inv
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** JavaScript (framework not specified, e.g., React, Vue, Svelte)
+* **Frontend:** JavaScript (framework React)
 * **Backend:** Python (FastAPI)
 
 ---
