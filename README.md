@@ -63,9 +63,9 @@ To get a local copy up and running, follow these steps.
 * **Example Feature 1:** Video verify
 * **Example Feature 2:** Content verify
 
-* **Example Feature 2:** [PPT](https://drive.google.com/file/d/1sALO6nJToa_fa0uelDD74etjjY2HCACe/view?usp=drivesdk)
---- [video url ](https://youtu.be/uxXSFvFLvM8)
-
+## [PPT](https://drive.google.com/file/d/1sALO6nJToa_fa0uelDD74etjjY2HCACe/view?usp=drivesdk)
+## [video url ](https://youtu.be/uxXSFvFLvM8)
+  
 ## 📄 License
 
 This project is open-source. Feel free to fork, modify, and use it.
